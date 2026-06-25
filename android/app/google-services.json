@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "743585338151",
+    "project_id": "equipment-borrow-1148e",
+    "storage_bucket": "equipment-borrow-1148e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:743585338151:android:44f5db8ed2ea9d842d0f02",
+        "android_client_info": {
+          "package_name": "com.example.test_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHOfKoWL95F4BBCxuOOUaGeOAzzCpfcWc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
